@@ -1,0 +1,1126 @@
+/* ========================================
+   RESET
+======================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", "Noto Kufi Arabic", sans-serif;
+  background: #f4f6f1;
+  color: #242e38;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.container {
+  width: min(1180px, 92%);
+  margin: 0 auto;
+}
+
+/* ========================================
+   ROOT
+======================================== */
+:root {
+  --primary: #8cc63e;
+  --dark: #242e38;
+  --darker: #181f26;
+  --light-bg: #f4f6f1;
+  --white: #ffffff;
+  --text: #242e38;
+  --muted: #6b7580;
+  --border: rgba(36, 46, 56, 0.08);
+  --shadow: 0 18px 50px rgba(36, 46, 56, 0.12);
+  --shadow-strong: 0 24px 60px rgba(0, 0, 0, 0.16);
+  --radius: 18px;
+  --radius-lg: 26px;
+  --radius-xl: 32px;
+  --gradient: linear-gradient(135deg, #8cc63e, #6fa52f);
+}
+
+/* ========================================
+   GENERAL
+======================================== */
+.section {
+  padding: 40px 0;
+}
+
+.section-label {
+  display: inline-block;
+  color: var(--primary);
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  margin-bottom: 10px;
+}
+
+.section-head {
+  text-align: center;
+  margin-bottom: 34px;
+}
+
+.section-head h2 {
+  font-size: 2.3rem;
+  margin-bottom: 10px;
+}
+
+.section-head p {
+  max-width: 720px;
+  margin: 0 auto;
+  color: var(--muted);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 22px;
+  border-radius: 14px;
+  font-weight: 700;
+  transition: 0.25s ease;
+  cursor: pointer;
+  border: none;
+}
+
+.primary-btn {
+  background: var(--gradient);
+  color: var(--white);
+  box-shadow: 0 14px 34px rgba(140, 198, 62, 0.28);
+}
+
+.secondary-btn {
+  border: 1px solid rgba(36, 46, 56, 0.14);
+  color: var(--dark);
+  background: rgba(255, 255, 255, 0.96);
+}
+
+.primary-btn:hover,
+.secondary-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* ========================================
+   HEADER
+======================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 3000;
+  background: rgba(244, 246, 241, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(36, 46, 56, 0.08);
+}
+
+.header-wrap {
+  min-height: 64px;
+  position: relative;
+}
+
+.nav-toggle {
+  display: none;
+}
+
+.site-logo {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+}
+
+.site-logo-img {
+  height: 24px;
+  width: auto;
+  object-fit: contain;
+}
+
+.site-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.site-nav a {
+  font-size: 14px;
+  font-weight: 600;
+  color: #242e38;
+  transition: 0.25s ease;
+}
+
+.site-nav a:hover,
+.site-nav a.active {
+  color: #8cc63e;
+}
+
+.header-side {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+}
+
+.lang-btn,
+.menu-btn {
+  width: 46px;
+  height: 40px;
+  border: 1px solid rgba(36, 46, 56, 0.12);
+  border-radius: 16px;
+  background: #ffffff;
+  color: #242e38;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.lang-btn {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.lang-btn:hover,
+.menu-btn:hover {
+  background: rgba(140, 198, 62, 0.12);
+  color: #8cc63e;
+}
+
+.menu-btn {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.menu-btn span {
+  width: 20px;
+  height: 2px;
+  background: #242e38;
+  border-radius: 2px;
+  display: block;
+}
+
+/* ========================================
+   HEADER LAPTOP
+======================================== */
+
+/* English laptop */
+html[dir="ltr"] .site-logo {
+  left: 0;
+}
+
+html[dir="ltr"] .site-nav {
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+html[dir="ltr"] .header-side-left {
+  right: 0;
+}
+
+/* Arabic laptop */
+html[dir="rtl"] .site-logo {
+  right: 0;
+}
+
+html[dir="rtl"] .site-nav {
+  left: 50%;
+  transform: translate(-50%, -50%);
+  direction: rtl;
+  flex-direction: row;
+}
+
+html[dir="rtl"] .site-nav a {
+  direction: rtl;
+}
+
+html[dir="rtl"] .site-nav a {
+  direction: rtl;
+}
+
+html[dir="rtl"] .header-side-left {
+  left: 0;
+}
+
+/* hide menu button on laptop */
+@media (min-width: 769px) {
+  .header-side-right {
+    display: none;
+  }
+}
+
+/* ========================================
+   HEADER MOBILE
+======================================== */
+@media (max-width: 768px) {
+  .header-wrap {
+    min-height: 64px;
+    position: relative;
+  }
+
+  /* اللوجو دائمًا بالنص */
+  .site-logo {
+    position: absolute;
+    top: 50%;
+    left: 50% !important;
+    right: auto !important;
+    transform: translate(-50%, -50%) !important;
+    z-index: 20;
+  }
+
+  .site-logo-img {
+    height: 24px;
+    width: auto;
+  }
+
+  /* الأزرار */
+  .header-side-left,
+  .header-side-right {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 25;
+    display: flex;
+    align-items: center;
+  }
+
+  .menu-btn {
+    display: inline-flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  /* إنجليزي: menu يسار / lang يمين */
+  html[dir="ltr"] .header-side-right {
+    left: 0;
+    right: auto;
+  }
+
+  html[dir="ltr"] .header-side-left {
+    right: 0;
+    left: auto;
+  }
+
+  /* عربي: lang يسار / menu يمين */
+  html[dir="rtl"] .header-side-left {
+    left: 0;
+    right: auto;
+  }
+
+  html[dir="rtl"] .header-side-right {
+    right: 0;
+    left: auto;
+  }
+
+  /* منيو الجوال - نلغي أي تمركز قديم */
+  .site-nav {
+    position: absolute !important;
+    top: 100% !important;
+    transform: none !important;
+    margin: 0 !important;
+
+    background: #ffffff;
+    border: none;
+    border-radius: 0 0 22px 22px;
+    box-shadow: 0 18px 40px rgba(36, 46, 56, 0.08);
+
+    padding: 18px 20px 20px;
+    display: none;
+    flex-direction: column !important;
+    gap: 8px;
+    z-index: 50;
+  }
+
+  .site-nav::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--gradient);
+    border-radius: 999px;
+  }
+
+  .site-nav a {
+    width: 100%;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 10px 6px;
+    border-radius: 10px;
+    color: #242e38 !important;
+    background: transparent;
+  }
+
+  .site-nav a:hover {
+    background: rgba(140, 198, 62, 0.08);
+  }
+
+  .nav-toggle:checked ~ .site-nav {
+    display: flex;
+  }
+
+  /* إنجليزي: المنيو تفتح من اليسار */
+  html[dir="ltr"] .site-nav {
+    left: 0 !important;
+    right: auto !important;
+    width: calc(100% - 200px);
+    text-align: left;
+    align-items: flex-start;
+  }
+
+  html[dir="ltr"] .site-nav a {
+    text-align: left;
+  }
+
+  /* عربي: المنيو تفتح من اليمين */
+  html[dir="rtl"] .site-nav {
+    right: 0 !important;
+    left: auto !important;
+    width: calc(100% - 200px);
+    text-align: right;
+    align-items: flex-end;
+  }
+
+  html[dir="rtl"] .site-nav a {
+    text-align: right;
+  }
+}
+
+/* ========================================
+   WORK HERO
+======================================== */
+.work-hero {
+  position: relative;
+  min-height: 34vh;
+  display: flex;
+  align-items: center;
+  padding: 56px 0 42px;
+  overflow: hidden;
+  background: url("../assets/background.jpg") center center / cover no-repeat;
+}
+
+.work-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(244, 246, 241, 0.8),
+      rgba(244, 246, 241, 0.93)
+    ),
+    radial-gradient(circle at 20% 20%, rgba(145, 255, 0, 0.08), transparent 28%);
+}
+
+.work-hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 840px;
+}
+
+.work-hero-content h1 {
+  font-size: 2.9rem;
+  line-height: 1.1;
+  margin-bottom: 14px;
+}
+
+.work-hero-content p {
+  max-width: 720px;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+/* ========================================
+   WORK HERO LAPTOP
+======================================== */
+@media (min-width: 769px) {
+  .work-hero {
+    padding: 52px 0 38px;
+  }
+}
+
+/* ========================================
+   WORK HERO MOBILE
+======================================== */
+@media (max-width: 768px) {
+  .work-hero {
+    min-height: auto;
+    padding: 44px 0 32px;
+  }
+
+  .work-hero-content h1 {
+    font-size: 2.1rem;
+    line-height: 1.15;
+  }
+
+  .work-hero-content p {
+    font-size: 0.95rem;
+    max-width: 100%;
+  }
+}
+
+/* ========================================
+   FILTER BAR
+======================================== */
+.work-filter-bar {
+  padding: 26px 0 14px;
+}
+
+.filter-wrap {
+  width: 100%;
+  display: grid;
+  gap: 14px;
+}
+
+.filter-btn {
+  width: 100%;
+  min-height: 62px;
+  border: 1px solid rgba(36, 46, 56, 0.08);
+  background: rgba(255, 255, 255, 0.96);
+  color: var(--dark);
+  border-radius: 18px;
+  padding: 0 18px;
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.35;
+  text-align: center;
+  cursor: pointer;
+  transition:
+    transform 0.22s ease,
+    background 0.22s ease,
+    color 0.22s ease,
+    border-color 0.22s ease;
+}
+
+.filter-btn:hover {
+  transform: translateY(-2px);
+  border-color: rgba(140, 198, 62, 0.22);
+}
+
+.filter-btn.active {
+  background: var(--gradient);
+  color: var(--white);
+  border-color: transparent;
+}
+
+/* ========================================
+   FILTER BAR LAPTOP
+======================================== */
+@media (min-width: 769px) {
+  .filter-wrap {
+    grid-template-columns: 1.05fr 1.25fr 1fr 1.2fr 0.95fr;
+    max-width: 1180px;
+    margin: 0 auto;
+    gap: 14px;
+  }
+
+  .filter-btn {
+    min-height: 68px;
+    font-size: 0.96rem;
+    border-radius: 20px;
+    white-space: nowrap;
+  }
+}
+
+/* ========================================
+   FILTER BAR MOBILE
+======================================== */
+@media (max-width: 768px) {
+  .work-filter-bar {
+    padding: 18px 0 8px;
+  }
+
+  .filter-wrap {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .filter-btn {
+    min-height: 64px;
+    padding: 0 12px;
+    font-size: 0.9rem;
+    line-height: 1.3;
+    border-radius: 16px;
+  }
+
+  .filter-btn:first-child {
+    grid-column: 1 / -1;
+    min-height: 58px;
+  }
+}
+
+/* ========================================
+   FILTER BAR SMALL MOBILE
+======================================== */
+@media (max-width: 560px) {
+  .filter-wrap {
+    gap: 8px;
+  }
+
+  .filter-btn {
+    min-height: 58px;
+    font-size: 0.84rem;
+    padding: 0 10px;
+    border-radius: 14px;
+  }
+
+  .filter-btn:first-child {
+    min-height: 54px;
+  }
+}
+/* ========================================
+   WORK SECTIONS
+======================================== */
+.work-section {
+  padding: 34px 0 12px;
+}
+
+.work-section-head {
+  margin-bottom: 18px;
+}
+
+.work-section-head h2 {
+  font-size: 2rem;
+  line-height: 1.15;
+  margin-bottom: 8px;
+  color: var(--dark);
+}
+
+.work-section-head p {
+  max-width: 760px;
+  color: var(--muted);
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* ========================================
+   WORK SECTIONS LAPTOP
+======================================== */
+@media (min-width: 769px) {
+  .work-section {
+    padding: 42px 0 16px;
+  }
+
+  .work-section-head {
+    margin-bottom: 20px;
+  }
+}
+
+/* ========================================
+   WORK SECTIONS MOBILE
+======================================== */
+@media (max-width: 768px) {
+  .work-section {
+    padding: 28px 0 10px;
+  }
+
+  .work-section-head h2 {
+    font-size: 1.55rem;
+  }
+
+  .work-section-head p {
+    font-size: 0.94rem;
+  }
+}
+
+/* ========================================
+   WORK GRID
+======================================== */
+.work-grid {
+  display: grid;
+  gap: 22px;
+}
+
+.work-grid-small {
+  display: grid;
+  gap: 22px;
+}
+
+/* ========================================
+   WORK GRID LAPTOP
+======================================== */
+@media (min-width: 769px) {
+  .work-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .work-grid-small {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 760px;
+  }
+}
+
+/* ========================================
+   WORK GRID MOBILE
+======================================== */
+@media (max-width: 768px) {
+  .work-grid,
+  .work-grid-small {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+}
+
+/* ========================================
+   WORK CARDS
+======================================== */
+.work-item {
+  background: #ffffff;
+  border: 1px solid rgba(36, 46, 56, 0.05);
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  transition:
+    transform 0.28s ease,
+    border-color 0.28s ease;
+}
+
+.work-item:hover {
+  transform: translateY(-4px);
+  border-color: rgba(140, 198, 62, 0.18);
+}
+
+.work-card-image {
+  width: 100%;
+  aspect-ratio: 1.2 / 1;
+  overflow: hidden;
+  background: #eef2ea;
+}
+
+.work-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.work-item:hover .work-cover {
+  transform: scale(1.03);
+}
+
+.work-card-content {
+  padding: 16px 16px 18px;
+  background: #ffffff;
+}
+
+.work-card-content h3 {
+  font-size: 1.04rem;
+  margin-bottom: 8px;
+  color: var(--dark);
+  line-height: 1.3;
+}
+
+.work-card-content p {
+  color: var(--muted);
+  font-size: 0.93rem;
+  line-height: 1.68;
+  margin: 0;
+  max-width: 100%;
+}
+
+/* ========================================
+   WORK CARDS LAPTOP
+======================================== */
+@media (min-width: 769px) {
+  .work-card-image {
+    aspect-ratio: 1.2 / 1;
+  }
+}
+
+/* ========================================
+   WORK CARDS MOBILE
+======================================== */
+@media (max-width: 768px) {
+  .work-item {
+    border-radius: 16px;
+  }
+
+  .work-card-image {
+    aspect-ratio: 1.2 / 1;
+  }
+
+  .work-card-content {
+    padding: 13px 13px 15px;
+  }
+
+  .work-card-content h3 {
+    font-size: 0.97rem;
+    margin-bottom: 6px;
+  }
+
+  .work-card-content p {
+    font-size: 0.87rem;
+    line-height: 1.55;
+  }
+}
+
+/* ========================================
+   LIGHTBOX
+======================================== */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.98);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 5000;
+  padding: 18px;
+}
+
+.lightbox.open {
+  display: flex;
+}
+
+.lightbox-inner {
+  width: min(1220px, 96vw);
+  max-height: 94vh;
+  display: grid;
+  gap: 18px;
+  position: relative;
+  justify-items: center;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 999px;
+  background: rgba(36, 46, 56, 0.08);
+  color: #242e38;
+  cursor: pointer;
+  z-index: 20;
+  transition: 0.22s ease;
+}
+
+.lightbox-close:hover {
+  background: rgba(36, 46, 56, 0.14);
+}
+
+.lightbox-stage {
+  width: min(100%, 940px);
+  aspect-ratio: 1.2 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.lightbox-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform-origin: center center;
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.lightbox-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 999px;
+  background: rgba(36, 46, 56, 0.08);
+  color: #242e38;
+  cursor: pointer;
+  z-index: 15;
+  transition: 0.22s ease;
+}
+
+.lightbox-arrow:hover {
+  background: rgba(36, 46, 56, 0.14);
+}
+
+.lightbox-arrow-left {
+  left: 0;
+}
+
+.lightbox-arrow-right {
+  right: 0;
+}
+
+.lightbox-thumbs {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-top: 4px;
+}
+
+.lightbox-thumb {
+  width: 74px;
+  aspect-ratio: 1.2 / 1;
+  object-fit: cover;
+  border-radius: 10px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  opacity: 0.72;
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.lightbox-thumb:hover,
+.lightbox-thumb.active {
+  opacity: 1;
+  transform: translateY(-2px);
+  border-color: rgba(36, 46, 56, 0.12);
+}
+
+/* ========================================
+   LIGHTBOX LAPTOP
+======================================== */
+@media (min-width: 769px) {
+  .lightbox {
+    padding: 22px;
+  }
+
+  .lightbox-stage {
+    width: min(100%, 980px);
+    aspect-ratio: 1.2 / 1;
+  }
+
+  .lightbox-thumb {
+    width: 82px;
+    aspect-ratio: 1.2 / 1;
+  }
+}
+
+/* ========================================
+   LIGHTBOX MOBILE
+======================================== */
+@media (max-width: 768px) {
+  .lightbox {
+    padding: 12px;
+  }
+
+  .lightbox-inner {
+    width: 100%;
+    gap: 14px;
+  }
+
+  .lightbox-close {
+    width: 38px;
+    height: 38px;
+    top: 2px;
+    right: 2px;
+  }
+
+  .lightbox-stage {
+    width: 100%;
+    aspect-ratio: 1.2 / 1;
+  }
+
+  .lightbox-arrow {
+    display: none;
+  }
+
+  .lightbox-thumbs {
+    gap: 8px;
+    padding-top: 6px;
+  }
+
+  .lightbox-thumb {
+    width: 54px;
+    aspect-ratio: 1.2 / 1;
+    border-radius: 8px;
+  }
+}
+
+/* ========================================
+   LIGHTBOX SMALL MOBILE
+======================================== */
+@media (max-width: 560px) {
+  .lightbox-stage {
+    aspect-ratio: 1.2 / 1;
+  }
+
+  .lightbox-thumb {
+    width: 50px;
+    aspect-ratio: 1.2 / 1;
+  }
+}
+/* ========================================
+   FOOTER
+======================================== */
+.footer {
+  background: var(--darker);
+  color: var(--white);
+  margin-top: 80px;
+}
+
+.footer-top-line {
+  width: 100%;
+  height: 3px;
+  background: var(--gradient);
+}
+
+.footer-grid {
+  display: flex;
+  gap: 50px;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 56px 0 34px;
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 0;
+  text-align: start;
+}
+
+.footer-brand-col {
+  flex: 1.2;
+}
+
+.footer-logo-link {
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.footer-logo {
+  height: 30px;
+  width: auto;
+  object-fit: contain;
+  transition: 0.25s ease;
+}
+
+.footer-logo-link:hover .footer-logo {
+  transform: translateY(-2px);
+  opacity: 0.92;
+}
+
+.footer-brand-text {
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+.footer-services-list,
+.footer-links,
+.footer-contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.footer-services-list span,
+.footer-links a,
+.footer-contact-item {
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.footer-title {
+  color: var(--primary);
+  font-size: 1.08rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  transition: 0.25s ease;
+}
+
+.footer-title:hover {
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
+.footer-links a {
+  transition: 0.25s ease;
+}
+
+.footer-links a:hover {
+  color: var(--primary);
+  transform: translateX(3px);
+}
+
+.footer-contact-item {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  transition: 0.25s ease;
+}
+
+.footer-contact-item i {
+  width: 18px;
+  min-width: 18px;
+  text-align: center;
+  color: var(--primary);
+  font-size: 15px;
+  transition: 0.25s ease;
+}
+
+.footer-contact-item:hover {
+  color: var(--primary);
+  transform: translateX(4px);
+}
+
+.footer-contact-item:hover i {
+  color: var(--white);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 18px 0 22px;
+  text-align: center;
+}
+
+.footer-bottom p {
+  color: rgba(255, 255, 255, 0.46);
+  font-size: 13px;
+}
+
+/* ========================================
+   FOOTER MOBILE
+======================================== */
+@media (max-width: 768px) {
+  .footer-grid {
+    flex-direction: column;
+    gap: 34px;
+    padding: 46px 0 28px;
+  }
+
+  .footer-col {
+    width: 100%;
+  }
+}
