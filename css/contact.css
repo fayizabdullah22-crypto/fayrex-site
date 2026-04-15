@@ -36,9 +36,6 @@ input {
   margin: 0 auto;
 }
 
-/* ========================================
-   ROOT
-======================================== */
 :root {
   --primary: #8cc63e;
   --dark: #242e38;
@@ -56,9 +53,6 @@ input {
   --gradient: linear-gradient(135deg, #8cc63e, #6fa52f);
 }
 
-/* ========================================
-   GENERAL
-======================================== */
 .section {
   padding: 40px 0;
 }
@@ -116,9 +110,7 @@ input {
 .secondary-btn:hover {
   transform: translateY(-2px);
 }
-/* ========================================
-   HEADER
-======================================== */
+
 .site-header {
   position: sticky;
   top: 0;
@@ -220,11 +212,6 @@ input {
   display: block;
 }
 
-/* ========================================
-   HEADER LAPTOP
-======================================== */
-
-/* English laptop */
 html[dir="ltr"] .site-logo {
   left: 0;
 }
@@ -238,7 +225,6 @@ html[dir="ltr"] .header-side-left {
   right: 0;
 }
 
-/* Arabic laptop */
 html[dir="rtl"] .site-logo {
   right: 0;
 }
@@ -262,23 +248,18 @@ html[dir="rtl"] .header-side-left {
   left: 0;
 }
 
-/* hide menu button on laptop */
 @media (min-width: 769px) {
   .header-side-right {
     display: none;
   }
 }
 
-/* ========================================
-   HEADER MOBILE
-======================================== */
 @media (max-width: 768px) {
   .header-wrap {
     min-height: 64px;
     position: relative;
   }
 
-  /* اللوجو دائمًا بالنص */
   .site-logo {
     position: absolute;
     top: 50%;
@@ -293,7 +274,6 @@ html[dir="rtl"] .header-side-left {
     width: auto;
   }
 
-  /* الأزرار */
   .header-side-left,
   .header-side-right {
     position: absolute;
@@ -310,7 +290,6 @@ html[dir="rtl"] .header-side-left {
     gap: 5px;
   }
 
-  /* إنجليزي: menu يسار / lang يمين */
   html[dir="ltr"] .header-side-right {
     left: 0;
     right: auto;
@@ -321,7 +300,6 @@ html[dir="rtl"] .header-side-left {
     left: auto;
   }
 
-  /* عربي: lang يسار / menu يمين */
   html[dir="rtl"] .header-side-left {
     left: 0;
     right: auto;
@@ -332,7 +310,6 @@ html[dir="rtl"] .header-side-left {
     left: auto;
   }
 
-  /* منيو الجوال - نلغي أي تمركز قديم */
   .site-nav {
     position: absolute !important;
     top: 100% !important;
@@ -380,7 +357,6 @@ html[dir="rtl"] .header-side-left {
     display: flex;
   }
 
-  /* إنجليزي: المنيو تفتح من اليسار */
   html[dir="ltr"] .site-nav {
     left: 0 !important;
     right: auto !important;
@@ -393,7 +369,6 @@ html[dir="rtl"] .header-side-left {
     text-align: left;
   }
 
-  /* عربي: المنيو تفتح من اليمين */
   html[dir="rtl"] .site-nav {
     right: 0 !important;
     left: auto !important;
@@ -406,9 +381,7 @@ html[dir="rtl"] .header-side-left {
     text-align: right;
   }
 }
-/* ========================================
-   CONTACT HERO
-======================================== */
+
 .contact-hero {
   position: relative;
   padding: 56px 0 30px;
@@ -458,18 +431,12 @@ html[dir="rtl"] .header-side-left {
   min-width: 220px;
 }
 
-/* ========================================
-   CONTACT HERO LAPTOP
-======================================== */
 @media (min-width: 769px) {
   .contact-hero {
     padding: 60px 0 34px;
   }
 }
 
-/* ========================================
-   CONTACT HERO MOBILE
-======================================== */
 @media (max-width: 768px) {
   .contact-hero {
     padding: 42px 0 22px;
@@ -489,9 +456,6 @@ html[dir="rtl"] .header-side-left {
   }
 }
 
-/* ========================================
-   CONTACT MAIN
-======================================== */
 .contact-main {
   padding: 14px 0 30px;
 }
@@ -525,9 +489,6 @@ html[dir="rtl"] .header-side-left {
   max-width: 560px;
 }
 
-/* ========================================
-   CONTACT MAIN LAPTOP
-======================================== */
 @media (min-width: 769px) {
   .contact-layout {
     grid-template-columns: 1fr 1fr;
@@ -540,9 +501,6 @@ html[dir="rtl"] .header-side-left {
   }
 }
 
-/* ========================================
-   CONTACT MAIN MOBILE
-======================================== */
 @media (max-width: 768px) {
   .contact-layout {
     grid-template-columns: 1fr;
@@ -559,9 +517,6 @@ html[dir="rtl"] .header-side-left {
   }
 }
 
-/* ========================================
-   CONTACT SLIDER BOX
-======================================== */
 .contact-slider-box {
   position: relative;
   width: 100%;
@@ -589,18 +544,12 @@ html[dir="rtl"] .header-side-left {
   transform: scale(1);
 }
 
-/* ========================================
-   CONTACT SLIDER BOX LAPTOP
-======================================== */
 @media (min-width: 769px) {
   .contact-slider-box {
     aspect-ratio: 1.18 / 1;
   }
 }
 
-/* ========================================
-   CONTACT SLIDER BOX MOBILE
-======================================== */
 @media (max-width: 768px) {
   .contact-slider-box {
     aspect-ratio: 1.12 / 1;
@@ -608,9 +557,6 @@ html[dir="rtl"] .header-side-left {
   }
 }
 
-/* ========================================
-   CONTACT FORM
-======================================== */
 .contact-form {
   display: flex;
   flex-direction: column;
@@ -667,9 +613,6 @@ html[dir="rtl"] .header-side-left {
   min-width: 180px;
 }
 
-/* ========================================
-   CONTACT FORM LAPTOP
-======================================== */
 @media (min-width: 769px) {
   .form-group input,
   .form-group textarea {
@@ -677,9 +620,6 @@ html[dir="rtl"] .header-side-left {
   }
 }
 
-/* ========================================
-   CONTACT FORM MOBILE
-======================================== */
 @media (max-width: 768px) {
   .form-group input,
   .form-group textarea {
@@ -696,9 +636,7 @@ html[dir="rtl"] .header-side-left {
     min-width: 100%;
   }
 }
-/* ========================================
-   FOOTER
-======================================== */
+
 .footer {
   background: var(--darker);
   color: var(--white);
@@ -830,9 +768,6 @@ html[dir="rtl"] .header-side-left {
   font-size: 13px;
 }
 
-/* ========================================
-   FOOTER MOBILE
-======================================== */
 @media (max-width: 768px) {
   .footer-grid {
     flex-direction: column;

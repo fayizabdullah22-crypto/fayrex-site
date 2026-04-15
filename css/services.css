@@ -36,9 +36,6 @@ input {
   margin: 0 auto;
 }
 
-/* ========================================
-   ROOT
-======================================== */
 :root {
   --primary: #8cc63e;
   --dark: #242e38;
@@ -56,9 +53,6 @@ input {
   --gradient: linear-gradient(135deg, #8cc63e, #6fa52f);
 }
 
-/* ========================================
-   GENERAL
-======================================== */
 .section {
   padding: 40px 0;
 }
@@ -117,9 +111,6 @@ input {
   transform: translateY(-2px);
 }
 
-/* ========================================
-   HEADER
-======================================== */
 .site-header {
   position: sticky;
   top: 0;
@@ -221,11 +212,6 @@ input {
   display: block;
 }
 
-/* ========================================
-   HEADER LAPTOP
-======================================== */
-
-/* English laptop */
 html[dir="ltr"] .site-logo {
   left: 0;
 }
@@ -239,7 +225,6 @@ html[dir="ltr"] .header-side-left {
   right: 0;
 }
 
-/* Arabic laptop */
 html[dir="rtl"] .site-logo {
   right: 0;
 }
@@ -263,23 +248,18 @@ html[dir="rtl"] .header-side-left {
   left: 0;
 }
 
-/* hide menu button on laptop */
 @media (min-width: 769px) {
   .header-side-right {
     display: none;
   }
 }
 
-/* ========================================
-   HEADER MOBILE
-======================================== */
 @media (max-width: 768px) {
   .header-wrap {
     min-height: 64px;
     position: relative;
   }
 
-  /* اللوجو دائمًا بالنص */
   .site-logo {
     position: absolute;
     top: 50%;
@@ -294,7 +274,6 @@ html[dir="rtl"] .header-side-left {
     width: auto;
   }
 
-  /* الأزرار */
   .header-side-left,
   .header-side-right {
     position: absolute;
@@ -311,7 +290,6 @@ html[dir="rtl"] .header-side-left {
     gap: 5px;
   }
 
-  /* إنجليزي: menu يسار / lang يمين */
   html[dir="ltr"] .header-side-right {
     left: 0;
     right: auto;
@@ -322,7 +300,6 @@ html[dir="rtl"] .header-side-left {
     left: auto;
   }
 
-  /* عربي: lang يسار / menu يمين */
   html[dir="rtl"] .header-side-left {
     left: 0;
     right: auto;
@@ -333,7 +310,6 @@ html[dir="rtl"] .header-side-left {
     left: auto;
   }
 
-  /* منيو الجوال - نلغي أي تمركز قديم */
   .site-nav {
     position: absolute !important;
     top: 100% !important;
@@ -381,7 +357,6 @@ html[dir="rtl"] .header-side-left {
     display: flex;
   }
 
-  /* إنجليزي: المنيو تفتح من اليسار */
   html[dir="ltr"] .site-nav {
     left: 0 !important;
     right: auto !important;
@@ -394,7 +369,6 @@ html[dir="rtl"] .header-side-left {
     text-align: left;
   }
 
-  /* عربي: المنيو تفتح من اليمين */
   html[dir="rtl"] .site-nav {
     right: 0 !important;
     left: auto !important;
@@ -408,9 +382,6 @@ html[dir="rtl"] .header-side-left {
   }
 }
 
-/* ========================================
-   SERVICES HERO
-======================================== */
 .services-hero {
   position: relative;
   padding: 56px 0 30px;
@@ -451,18 +422,12 @@ html[dir="rtl"] .header-side-left {
   color: var(--muted);
 }
 
-/* ========================================
-   SERVICES HERO LAPTOP
-======================================== */
 @media (min-width: 769px) {
   .services-hero {
     padding: 60px 0 34px;
   }
 }
 
-/* ========================================
-   SERVICES HERO MOBILE
-======================================== */
 @media (max-width: 768px) {
   .services-hero {
     padding: 42px 0 22px;
@@ -477,24 +442,15 @@ html[dir="rtl"] .header-side-left {
   }
 }
 
-/* ========================================
-   SERVICES SECTION
-======================================== */
 .services-section {
   padding: 24px 0 40px;
 }
 
-/* ========================================
-   SERVICES GRID
-======================================== */
 .services-grid {
   display: grid;
   gap: 24px;
 }
 
-/* ========================================
-   SERVICE BOX
-======================================== */
 .service-box {
   background: #ffffff;
   border-radius: 26px;
@@ -557,9 +513,6 @@ html[dir="rtl"] .header-side-left {
   transform: translateY(-2px);
 }
 
-/* ========================================
-   SERVICES LAPTOP
-======================================== */
 @media (min-width: 769px) {
   .services-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -570,9 +523,6 @@ html[dir="rtl"] .header-side-left {
   }
 }
 
-/* ========================================
-   SERVICES MOBILE
-======================================== */
 @media (max-width: 768px) {
   .services-grid {
     grid-template-columns: 1fr;
@@ -599,9 +549,6 @@ html[dir="rtl"] .header-side-left {
   }
 }
 
-/* ========================================
-   FOOTER
-======================================== */
 .footer {
   background: var(--darker);
   color: var(--white);
@@ -733,9 +680,6 @@ html[dir="rtl"] .header-side-left {
   font-size: 13px;
 }
 
-/* ========================================
-   FOOTER MOBILE
-======================================== */
 @media (max-width: 768px) {
   .footer-grid {
     flex-direction: column;

@@ -36,9 +36,6 @@ input {
   margin: 0 auto;
 }
 
-/* ========================================
-   ROOT
-======================================== */
 :root {
   --primary: #8cc63e;
   --dark: #242e38;
@@ -56,9 +53,6 @@ input {
   --gradient: linear-gradient(135deg, #8cc63e, #6fa52f);
 }
 
-/* ========================================
-   GENERAL
-======================================== */
 .section {
   padding: 40px 0;
 }
@@ -117,9 +111,6 @@ input {
   transform: translateY(-2px);
 }
 
-/* ========================================
-   HEADER
-======================================== */
 .site-header {
   position: sticky;
   top: 0;
@@ -221,11 +212,6 @@ input {
   display: block;
 }
 
-/* ========================================
-   HEADER LAPTOP
-======================================== */
-
-/* English laptop */
 html[dir="ltr"] .site-logo {
   left: 0;
 }
@@ -239,7 +225,6 @@ html[dir="ltr"] .header-side-left {
   right: 0;
 }
 
-/* Arabic laptop */
 html[dir="rtl"] .site-logo {
   right: 0;
 }
@@ -263,23 +248,18 @@ html[dir="rtl"] .header-side-left {
   left: 0;
 }
 
-/* hide menu button on laptop */
 @media (min-width: 769px) {
   .header-side-right {
     display: none;
   }
 }
 
-/* ========================================
-   HEADER MOBILE
-======================================== */
 @media (max-width: 768px) {
   .header-wrap {
     min-height: 64px;
     position: relative;
   }
 
-  /* اللوجو دائمًا بالنص */
   .site-logo {
     position: absolute;
     top: 50%;
@@ -294,7 +274,6 @@ html[dir="rtl"] .header-side-left {
     width: auto;
   }
 
-  /* الأزرار */
   .header-side-left,
   .header-side-right {
     position: absolute;
@@ -311,7 +290,6 @@ html[dir="rtl"] .header-side-left {
     gap: 5px;
   }
 
-  /* إنجليزي: menu يسار / lang يمين */
   html[dir="ltr"] .header-side-right {
     left: 0;
     right: auto;
@@ -322,7 +300,6 @@ html[dir="rtl"] .header-side-left {
     left: auto;
   }
 
-  /* عربي: lang يسار / menu يمين */
   html[dir="rtl"] .header-side-left {
     left: 0;
     right: auto;
@@ -333,7 +310,6 @@ html[dir="rtl"] .header-side-left {
     left: auto;
   }
 
-  /* منيو الجوال - نلغي أي تمركز قديم */
   .site-nav {
     position: absolute !important;
     top: 100% !important;
@@ -381,7 +357,6 @@ html[dir="rtl"] .header-side-left {
     display: flex;
   }
 
-  /* إنجليزي: المنيو تفتح من اليسار */
   html[dir="ltr"] .site-nav {
     left: 0 !important;
     right: auto !important;
@@ -394,7 +369,6 @@ html[dir="rtl"] .header-side-left {
     text-align: left;
   }
 
-  /* عربي: المنيو تفتح من اليمين */
   html[dir="rtl"] .site-nav {
     right: 0 !important;
     left: auto !important;
@@ -408,9 +382,6 @@ html[dir="rtl"] .header-side-left {
   }
 }
 
-/* ========================================
-   HERO
-======================================== */
 .hero {
   position: relative;
   padding: 95px 0 75px;
@@ -476,10 +447,6 @@ html[dir="rtl"] .header-side-left {
   gap: 14px;
 }
 
-/* ========================================
-   HERO LAPTOP
-======================================== */
-/* HERO LAPTOP */
 @media (min-width: 769px) {
   .hero {
     display: flex;
@@ -505,9 +472,6 @@ html[dir="rtl"] .header-side-left {
   }
 }
 
-/* ========================================
-   HERO MOBILE
-======================================== */
 @media (max-width: 768px) {
   .hero {
     min-height: auto;
@@ -549,9 +513,6 @@ html[dir="rtl"] .header-side-left {
   }
 }
 
-/* ========================================
-   CORE DISCIPLINES
-======================================== */
 .showcase-section .section-head {
   text-align: center;
 }
@@ -636,18 +597,12 @@ html[dir="rtl"] .header-side-left {
   line-height: 1.7;
 }
 
-/* ========================================
-   CORE LAPTOP
-======================================== */
 @media (min-width: 769px) {
   .showcase-grid {
     grid-template-columns: repeat(4, 1fr);
   }
 }
 
-/* ========================================
-   CORE MOBILE
-======================================== */
 @media (max-width: 768px) {
   .showcase-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -687,9 +642,7 @@ html[dir="rtl"] .header-side-left {
     border-radius: 10px;
   }
 }
-/* ========================================
-   FOOTER
-======================================== */
+
 .footer {
   background: var(--darker);
   color: var(--white);
@@ -821,9 +774,6 @@ html[dir="rtl"] .header-side-left {
   font-size: 13px;
 }
 
-/* ========================================
-   FOOTER MOBILE
-======================================== */
 @media (max-width: 768px) {
   .footer-grid {
     flex-direction: column;

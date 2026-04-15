@@ -53,9 +53,6 @@ input {
   --gradient: linear-gradient(135deg, #8cc63e, #6fa52f);
 }
 
-/* ========================================
-   GENERAL
-======================================== */
 .section {
   padding: 40px 0;
 }
@@ -114,9 +111,6 @@ input {
   transform: translateY(-2px);
 }
 
-/* ========================================
-   HEADER
-======================================== */
 .site-header {
   position: sticky;
   top: 0;
@@ -218,11 +212,6 @@ input {
   display: block;
 }
 
-/* ========================================
-   HEADER LAPTOP
-======================================== */
-
-/* English laptop */
 html[dir="ltr"] .site-logo {
   left: 0;
 }
@@ -236,7 +225,6 @@ html[dir="ltr"] .header-side-left {
   right: 0;
 }
 
-/* Arabic laptop */
 html[dir="rtl"] .site-logo {
   right: 0;
 }
@@ -260,23 +248,18 @@ html[dir="rtl"] .header-side-left {
   left: 0;
 }
 
-/* hide menu button on laptop */
 @media (min-width: 769px) {
   .header-side-right {
     display: none;
   }
 }
 
-/* ========================================
-   HEADER MOBILE
-======================================== */
 @media (max-width: 768px) {
   .header-wrap {
     min-height: 64px;
     position: relative;
   }
 
-  /* اللوجو دائمًا بالنص */
   .site-logo {
     position: absolute;
     top: 50%;
@@ -291,7 +274,6 @@ html[dir="rtl"] .header-side-left {
     width: auto;
   }
 
-  /* الأزرار */
   .header-side-left,
   .header-side-right {
     position: absolute;
@@ -308,7 +290,6 @@ html[dir="rtl"] .header-side-left {
     gap: 5px;
   }
 
-  /* إنجليزي: menu يسار / lang يمين */
   html[dir="ltr"] .header-side-right {
     left: 0;
     right: auto;
@@ -319,7 +300,6 @@ html[dir="rtl"] .header-side-left {
     left: auto;
   }
 
-  /* عربي: lang يسار / menu يمين */
   html[dir="rtl"] .header-side-left {
     left: 0;
     right: auto;
@@ -330,7 +310,6 @@ html[dir="rtl"] .header-side-left {
     left: auto;
   }
 
-  /* منيو الجوال - نلغي أي تمركز قديم */
   .site-nav {
     position: absolute !important;
     top: 100% !important;
@@ -378,7 +357,6 @@ html[dir="rtl"] .header-side-left {
     display: flex;
   }
 
-  /* إنجليزي: المنيو تفتح من اليسار */
   html[dir="ltr"] .site-nav {
     left: 0 !important;
     right: auto !important;
@@ -391,7 +369,6 @@ html[dir="rtl"] .header-side-left {
     text-align: left;
   }
 
-  /* عربي: المنيو تفتح من اليمين */
   html[dir="rtl"] .site-nav {
     right: 0 !important;
     left: auto !important;
@@ -405,9 +382,6 @@ html[dir="rtl"] .header-side-left {
   }
 }
 
-/* ========================================
-   WORK HERO
-======================================== */
 .work-hero {
   position: relative;
   min-height: 34vh;
@@ -450,18 +424,12 @@ html[dir="rtl"] .header-side-left {
   font-size: 1rem;
 }
 
-/* ========================================
-   WORK HERO LAPTOP
-======================================== */
 @media (min-width: 769px) {
   .work-hero {
     padding: 52px 0 38px;
   }
 }
 
-/* ========================================
-   WORK HERO MOBILE
-======================================== */
 @media (max-width: 768px) {
   .work-hero {
     min-height: auto;
@@ -479,9 +447,6 @@ html[dir="rtl"] .header-side-left {
   }
 }
 
-/* ========================================
-   FILTER BAR
-======================================== */
 .work-filter-bar {
   padding: 26px 0 14px;
 }
@@ -523,9 +488,6 @@ html[dir="rtl"] .header-side-left {
   border-color: transparent;
 }
 
-/* ========================================
-   FILTER BAR LAPTOP
-======================================== */
 @media (min-width: 769px) {
   .filter-wrap {
     grid-template-columns: 1.05fr 1.25fr 1fr 1.2fr 0.95fr;
@@ -542,9 +504,6 @@ html[dir="rtl"] .header-side-left {
   }
 }
 
-/* ========================================
-   FILTER BAR MOBILE
-======================================== */
 @media (max-width: 768px) {
   .work-filter-bar {
     padding: 18px 0 8px;
@@ -569,9 +528,6 @@ html[dir="rtl"] .header-side-left {
   }
 }
 
-/* ========================================
-   FILTER BAR SMALL MOBILE
-======================================== */
 @media (max-width: 560px) {
   .filter-wrap {
     gap: 8px;
@@ -588,9 +544,7 @@ html[dir="rtl"] .header-side-left {
     min-height: 54px;
   }
 }
-/* ========================================
-   WORK SECTIONS
-======================================== */
+
 .work-section {
   padding: 34px 0 12px;
 }
@@ -613,9 +567,6 @@ html[dir="rtl"] .header-side-left {
   margin: 0;
 }
 
-/* ========================================
-   WORK SECTIONS LAPTOP
-======================================== */
 @media (min-width: 769px) {
   .work-section {
     padding: 42px 0 16px;
@@ -626,9 +577,6 @@ html[dir="rtl"] .header-side-left {
   }
 }
 
-/* ========================================
-   WORK SECTIONS MOBILE
-======================================== */
 @media (max-width: 768px) {
   .work-section {
     padding: 28px 0 10px;
@@ -643,9 +591,6 @@ html[dir="rtl"] .header-side-left {
   }
 }
 
-/* ========================================
-   WORK GRID
-======================================== */
 .work-grid {
   display: grid;
   gap: 22px;
@@ -656,9 +601,6 @@ html[dir="rtl"] .header-side-left {
   gap: 22px;
 }
 
-/* ========================================
-   WORK GRID LAPTOP
-======================================== */
 @media (min-width: 769px) {
   .work-grid {
     grid-template-columns: repeat(3, 1fr);
@@ -670,9 +612,6 @@ html[dir="rtl"] .header-side-left {
   }
 }
 
-/* ========================================
-   WORK GRID MOBILE
-======================================== */
 @media (max-width: 768px) {
   .work-grid,
   .work-grid-small {
@@ -681,9 +620,6 @@ html[dir="rtl"] .header-side-left {
   }
 }
 
-/* ========================================
-   WORK CARDS
-======================================== */
 .work-item {
   background: #ffffff;
   border: 1px solid rgba(36, 46, 56, 0.05);
@@ -738,18 +674,12 @@ html[dir="rtl"] .header-side-left {
   max-width: 100%;
 }
 
-/* ========================================
-   WORK CARDS LAPTOP
-======================================== */
 @media (min-width: 769px) {
   .work-card-image {
     aspect-ratio: 1.2 / 1;
   }
 }
 
-/* ========================================
-   WORK CARDS MOBILE
-======================================== */
 @media (max-width: 768px) {
   .work-item {
     border-radius: 16px;
@@ -774,9 +704,6 @@ html[dir="rtl"] .header-side-left {
   }
 }
 
-/* ========================================
-   LIGHTBOX
-======================================== */
 .lightbox {
   position: fixed;
   inset: 0;
@@ -897,9 +824,6 @@ html[dir="rtl"] .header-side-left {
   border-color: rgba(36, 46, 56, 0.12);
 }
 
-/* ========================================
-   LIGHTBOX LAPTOP
-======================================== */
 @media (min-width: 769px) {
   .lightbox {
     padding: 22px;
@@ -916,9 +840,6 @@ html[dir="rtl"] .header-side-left {
   }
 }
 
-/* ========================================
-   LIGHTBOX MOBILE
-======================================== */
 @media (max-width: 768px) {
   .lightbox {
     padding: 12px;
@@ -957,9 +878,6 @@ html[dir="rtl"] .header-side-left {
   }
 }
 
-/* ========================================
-   LIGHTBOX SMALL MOBILE
-======================================== */
 @media (max-width: 560px) {
   .lightbox-stage {
     aspect-ratio: 1.2 / 1;
@@ -970,9 +888,7 @@ html[dir="rtl"] .header-side-left {
     aspect-ratio: 1.2 / 1;
   }
 }
-/* ========================================
-   FOOTER
-======================================== */
+
 .footer {
   background: var(--darker);
   color: var(--white);
@@ -1104,9 +1020,6 @@ html[dir="rtl"] .header-side-left {
   font-size: 13px;
 }
 
-/* ========================================
-   FOOTER MOBILE
-======================================== */
 @media (max-width: 768px) {
   .footer-grid {
     flex-direction: column;
